@@ -22,6 +22,7 @@ I build reliable, lasting solutions for small businesses and independents: autom
 **Server security**
 
 - [Argus](https://github.com/RonanDavalan/Argus): counts the attacks on Debian and Ubuntu servers (SSH, Fail2Ban jails, CrowdSec scenarios) and keeps the history as charts, with no permanent service and no database.
+- [AllWatch](https://github.com/RonanDavalan/AllWatch): a tiny process supervisor for Linux, written in Bash; it starts each target in the foreground, judges its health from the kernel and a TCP port, and restarts it according to a per-target policy.
 
 **Windows**
 
