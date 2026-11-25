@@ -24,6 +24,10 @@ I build reliable, lasting solutions for small businesses and independents: autom
 - [Argus](https://github.com/RonanDavalan/Argus): counts the attacks on Debian and Ubuntu servers (SSH, Fail2Ban jails, CrowdSec scenarios) and keeps the history as charts, with no permanent service and no database.
 - [AllWatch](https://github.com/RonanDavalan/AllWatch): a tiny process supervisor for Linux, written in Bash; it starts each target in the foreground, judges its health from the kernel and a TCP port, and restarts it according to a per-target policy.
 
+**Documents at home**
+
+- [Dibab](https://github.com/RonanDavalan/dibab): sorts the administrative documents of a household on its own machines, with local language models; every session is journaled and `--rollback` undoes it.
+
 **Windows**
 
 - [WindowsOrchestrator](https://github.com/RonanDavalan/WindowsOrchestrator): PowerShell scripts for a reproducible configuration of dedicated Windows workstations.
