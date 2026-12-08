@@ -1,10 +1,10 @@
 ## Ronan Davalan
 
-Systems administrator and self-taught developer, independent. Debian and Linux infrastructure since 1997, supervision of AI models since 2023.
+Systems administrator and self-taught developer, independent. Debian and Linux infrastructure since 1997.
 
-I build reliable, lasting solutions for small businesses and independents: automation scripts, sovereign local networks, command-line tools.
+Reliable, lasting solutions for small businesses and independents: automation scripts, sovereign local networks, command-line tools.
 
-### What my tools do
+### What the tools do
 
 **Voice and accessibility**
 
@@ -14,9 +14,9 @@ I build reliable, lasting solutions for small businesses and independents: autom
 
 **Tools for language models**
 
-- [mcp-server-diwall-browser](https://github.com/RonanDavalan/mcp-server-diwall-browser): an MCP server that gives a model the screenshot, the accessibility tree and the gestures of the browser where the operator is signed in, under their confirmation.
+- [mcp-server-diwall-browser](https://github.com/RonanDavalan/mcp-server-diwall-browser): an MCP server that gives a model the screenshot, the accessibility tree and the gestures of the browser where the operator is signed in, with the operator's confirmation.
 - [LibreModular-MCP](https://github.com/RonanDavalan/LibreModular-MCP): a universal MCP server in Rust: a model drives GIMP, Krita, Blender, Inkscape and LibreOffice by running one complete script per call, through a Hub that exposes two tools.
-- [Diwall](https://github.com/RonanDavalan/diwall): lets a model see a web interface and replay browser scenarios.
+- [Diwall](https://github.com/RonanDavalan/diwall): a command-line tool, distinct from the MCP server above: the model and the operator see the same capture of a web interface, and browser scenarios can be replayed.
 - [Dinoer](https://github.com/RonanDavalan/dinoer): web research and structured extraction for language-model agents, with sourced reports.
 
 **Server security**
@@ -34,13 +34,13 @@ I build reliable, lasting solutions for small businesses and independents: autom
 
 ### How the work is done
 
-I design and direct; language models write the code under my supervision: Claude Code (Anthropic) on most projects, Google Gemini, Grok and Claude on WindowsOrchestrator. The credits of each project say who did what; for WindowsOrchestrator, they are in section 8.4 of its [developer guide](https://github.com/RonanDavalan/WindowsOrchestrator/blob/main/docs/en-US/DEVELOPER_GUIDE.md).
+Language models write the code, under human direction and supervision: Claude Code (Anthropic) on most projects, Google Gemini, Grok and Claude on WindowsOrchestrator. The credits of each project say who did what; for WindowsOrchestrator, they are in section 8.4 of its [developer guide](https://github.com/RonanDavalan/WindowsOrchestrator/blob/main/docs/en-US/DEVELOPER_GUIDE.md).
 
 ### Elsewhere
 
-- Website, in French: [www.davalan.fr](https://www.davalan.fr)
+- Website: [www.davalan.fr](https://www.davalan.fr/en/)
 - LinkedIn: [Ronan Davalan](https://www.linkedin.com/in/ronan-davalan)
 
 The project websites are available in English, French, German and Spanish.
 
-En français : parcours, réalisations et CV sur [davalan.fr](https://www.davalan.fr), qui est en français ; les sites des projets existent aussi en français.
+En français : parcours, réalisations et CV sur [davalan.fr](https://www.davalan.fr) ; les sites des projets existent aussi en français.
