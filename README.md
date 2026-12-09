@@ -15,7 +15,7 @@ Reliable, lasting solutions for small businesses and independents: automation sc
 **Tools for language models**
 
 - [mcp-server-diwall-browser](https://github.com/RonanDavalan/mcp-server-diwall-browser): an MCP server that gives a model the screenshot, the accessibility tree and the gestures of the browser where the operator is signed in, with the operator's confirmation.
-- [LibreModular-MCP](https://github.com/RonanDavalan/LibreModular-MCP): a universal MCP server in Rust: a model drives GIMP, Krita, Blender, Inkscape and LibreOffice by running one complete script per call, through a Hub that exposes two tools.
+- [LibreModular-MCP](https://github.com/RonanDavalan/LibreModular-MCP): a universal MCP server in Rust: a model drives GIMP, Krita, Blender, Inkscape, LibreOffice and engines for code, rendering and sound by running one complete script per call, through a Hub that exposes two tools.
 - [Diwall](https://github.com/RonanDavalan/diwall): a command-line tool, distinct from the MCP server above: the model and the operator see the same capture of a web interface, and browser scenarios can be replayed.
 - [Dinoer](https://github.com/RonanDavalan/dinoer): web research and structured extraction for language-model agents, with sourced reports.
 
